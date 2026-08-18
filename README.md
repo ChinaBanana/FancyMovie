@@ -1,3 +1,5 @@
+
+
 # FancyMovie
 
 **Keyword: MVVM, RxSwift**
@@ -5,7 +7,7 @@
 Swift 练手项目，仿Cineast, 查看热门影视剧明星等信息，API来源[The Movie Database API](https://developers.themoviedb.org/3/authentication)
 
 ###### 项目结构
- * APPDelegate 无需多说
+ * AppDelegate 无需多说
  * RootViewController 继承自TabBarController，包含Sections下的三个部分
  * General中东西略杂：APIService 所有的网络请求都在此文件中实现，NavigatorService 实现页面之间的跳转，其他的为工具类
  * Marco中只有一个文件，定义了一些常用的东东
